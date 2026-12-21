@@ -56,6 +56,16 @@ h1 span{display:block}
 .cover::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1111,#fff2 1%,#13131713 2.1%,transparent 4.3%,transparent 78%,#0e101714);border-left:1px solid #0001}
 .inside{width:min(50%,270px);transform:translate(28%,2%) rotate(10deg)}
 .downloads{padding:2.55rem 0 3.5rem}
+.briefing{border-inline-start:4px solid var(--red);padding:.92rem 1.1rem 1rem;background:var(--soft);margin-block:0 1.95rem}
+.briefing h2{font:700 1.04rem/1.4 Inter,Vazirmatn,sans-serif;letter-spacing:-.012em;color:#b8001c;margin-bottom:.28rem}
+.briefing p{font-size:.97rem;line-height:1.55;color:#25272d;text-wrap:pretty}
+:root[dir="rtl"] .briefing h2{letter-spacing:0}
+:root[dir="rtl"] .briefing p{font-size:1.02rem;line-height:1.8}
+@media(max-width:700px){
+ .briefing{margin-bottom:1.35rem;padding:.78rem .86rem .86rem}
+ .briefing h2{font-size:1rem}
+ .briefing p{font-size:.93rem}
+}
 .heading{gap:1rem;margin-bottom:1.28rem}
 h2{font-size:clamp(1.65rem,2.3vw,2rem);letter-spacing:-.045em;line-height:1.25}
 .heading>span{color:var(--grey);font-size:.9rem}
