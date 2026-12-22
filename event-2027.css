@@ -86,7 +86,7 @@ h1 span,h2 span{color:var(--red)}
 .timer span{display:block;font-size:.64rem;margin-top:.55rem}
 .section{padding-block:clamp(3.8rem,6vw,6rem)}
 .two{display:grid;grid-template-columns:35% 1fr;gap:9%;align-items:start}
-h2{font-size:clamp(2.5rem,4.2vw,3.9rem);line-height:1.1}
+h2{font-size:clamp(2.5rem,4.2vw,3.9rem);line-height:1.2}
 h3{font-size:1.16rem;line-height:1.33;letter-spacing:-.03em}
 .summary{font-size:1.07rem;margin-top:1.5rem}
 .summary strong{color:var(--ink)}
@@ -120,7 +120,8 @@ h3{font-size:1.16rem;line-height:1.33;letter-spacing:-.03em}
 .dates li:last-child{border-bottom:1px solid var(--line)}
 .routes{border-top:1px solid var(--line);margin-top:1.4rem}
 .routes h3{margin-top:1.4rem;font-size:1.02rem}
-.routes p,.routes .textlink{margin-top:.38rem}
+.routes p{margin-top:.38rem}
+.routes .textlink{display:flex;width:fit-content;min-height:44px;margin-top:.25rem;align-items:center}
 .faq h3{padding:1.1rem 0;border-top:2px solid var(--ink)}
 details{border-top:1px solid var(--line)}
 details:last-child{border-bottom:1px solid var(--line)}
