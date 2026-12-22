@@ -267,3 +267,10 @@ footer{padding-block:2.2rem}
 }
 .inline-link{color:#ad001c;text-decoration:underline;text-underline-offset:3px}
 .qualification{font-weight:700;margin-top:1.35rem;padding-left:.85rem;border-left:3px solid var(--red);font-size:.97rem}
+
+/* On older pages keep both registration links usable before the script loads. */
+.routes > h3:not(:only-of-type),.routes > h3:not(:only-of-type) + p{display:none}
+.routes > h3:not(:only-of-type) ~ a.textlink{font-size:0}
+.routes > h3:not(:only-of-type) ~ a[hreflang]::before{font-size:.96rem}
+.routes > h3:not(:only-of-type) ~ a[hreflang="tr"]::before{content:"Türkçe kayıt formu"}
+.routes > h3:not(:only-of-type) ~ a[hreflang="en"]::before{content:"English registration form"}

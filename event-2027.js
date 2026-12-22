@@ -2,6 +2,45 @@
 (() => {
   const get = id => document.getElementById(id);
   const turkish = document.documentElement.lang === 'tr';
+
+  // Normalise the two language choices on cached copies of the 2027 pages.
+  const forms = document.querySelector('#athletes .routes');
+  if (forms && forms.querySelector('h3:nth-of-type(2)')) {
+    const heading = document.createElement('h3');
+    heading.textContent = turkish ? 'Kayıt dilini seç' : 'Choose your registration language';
+    const hint = document.createElement('p');
+    hint.textContent = turkish
+      ? 'Tercih ettiğin dilde tek bir form doldurman yeterli.'
+      : 'Submit one form in your preferred language.';
+
+    function formLink(lang, href, label) {
+      const link = document.createElement('a');
+      link.className = 'textlink';
+      link.href = href;
+      link.lang = link.hreflang = lang;
+      link.textContent = label;
+      const arrow = forms.querySelector('.textlink svg');
+      if (arrow) link.append(arrow.cloneNode(true));
+      return link;
+    }
+    const tr = formLink('tr', '/Regis.html', 'Türkçe kayıt formu');
+    const en = formLink('en', '/ENRegistration.html', 'English registration form');
+    forms.replaceChildren(heading, hint, ...(turkish ? [tr, en] : [en, tr]));
+    const entry = document.querySelector('.hero .actions a[href="#athletes"]');
+    if (turkish && entry) {
+      entry.href = tr.href;
+      entry.replaceChildren('Sporcu kaydı', tr.querySelector('svg')?.cloneNode(true) || '');
+    }
+    const title = document.querySelector('.hero h1, .intro-page h1');
+    if (title) title.lang = 'en';
+    const download = document.querySelector('.guide a[download]');
+    if (download) {
+      const pdf = new URL(download.href);
+      pdf.searchParams.set('v', '20261222-3');
+      download.href = pdf.href;
+    }
+  }
+
   const menu = get('menu');
   const nav = get('navigation');
   if (nav && menu) {
