@@ -59,6 +59,7 @@ h1 span{display:block}
 .briefing{border-inline-start:4px solid var(--red);padding:.92rem 1.1rem 1rem;background:var(--soft);margin-block:0 1.95rem}
 .briefing h2{font:700 1.04rem/1.4 Inter,Vazirmatn,sans-serif;letter-spacing:-.012em;color:#b8001c;margin-bottom:.28rem}
 .briefing p{font-size:.97rem;line-height:1.55;color:#25272d;text-wrap:pretty}
+.briefing p+p{margin-top:.48rem}
 :root[dir="rtl"] .briefing h2{letter-spacing:0}
 :root[dir="rtl"] .briefing p{font-size:1.02rem;line-height:1.8}
 @media(max-width:700px){
