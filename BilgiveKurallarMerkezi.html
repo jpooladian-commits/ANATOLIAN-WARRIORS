@@ -1,148 +1,40 @@
 <!doctype html>
-<html lang="tr" class="h-full">
+<html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anatolian Warriors - Sözleşme ve Kurallar Menüsü</title>
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: { gold: '#D4AF37', 'gold-dark': '#B8960C', obsidian: '#0A0A0A', charcoal: '#1A1A1A', slate: '#2A2A2A' },
-          fontFamily: { oswald: ['Oswald', 'sans-serif'], barlow: ['Barlow', 'sans-serif'] }
-        }
-      }
-    }
-  </script>
-  <style>
-    html, body { height: 100%; margin: 0; }
-    .app-root { height: 100%; overflow-y: auto; overflow-x: hidden; }
-    .hero-bg { background: radial-gradient(ellipse at center, #1a1a1a 0%, #0a0a0a 70%); position: relative; overflow: hidden; }
-    .hero-bg::before { content:''; position:absolute; inset:0; background: repeating-conic-gradient(rgba(212,175,55,0.01) 0% 25%, transparent 0% 50%) 0 0/80px 80px; }
-    .section-divider { height:1px; background: linear-gradient(90deg, transparent, #D4AF37, transparent); }
-    .nav-card { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
-    .nav-card:hover { transform: translateY(-4px); border-color: #D4AF37; box-shadow: 0 10px 30px rgba(212,175,55,0.08); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bilgi ve kurallar | Anatolian Warriors 2027</title>
+<meta name="description" content="Sporcu el kitabı, kurallar, seyirci rehberi, biletler ve KVKK belgelerine ulaşın.">
+<meta name="theme-color" content="#101012">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Bilgi ve kurallar | Anatolian Warriors 2027">
+<meta property="og:description" content="Sporcu el kitabı, kurallar, seyirci rehberi, biletler ve KVKK belgelerine ulaşın.">
+<meta property="og:url" content="https://www.anatolianwarriors.com.tr/BilgiveKurallarMerkezi.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<link rel="icon" href="/handbook/assets/aw.svg" type="image/svg+xml">
+<link rel="preload" href="/handbook/assets/oswald.woff2" as="font" crossorigin>
+<link rel="stylesheet" href="/aw27/site.css">
+<link rel="canonical" href="https://www.anatolianwarriors.com.tr/BilgiveKurallarMerkezi.html">
+<meta property="og:image" content="https://www.anatolianwarriors.com.tr/aw27/shot-2.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<script src="/aw27/site.js" defer></script>
 </head>
-<body class="h-full bg-obsidian text-white font-barlow">
-  <div class="app-root flex flex-col justify-between">
-    
-    <div>
-      <header class="fixed top-0 w-full z-50 bg-obsidian/95 backdrop-blur-md border-b border-gold/10">
-        <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-          <a href="/"><div class="font-oswald text-xl md:text-2xl font-bold tracking-wider"><span class="text-gold">ANATOLIAN</span> <span class="text-white">WARRIORS</span></div></a>
-          <a href="/Ticketing.html" class="px-4 py-1.5 border border-gold/40 rounded text-xs font-semibold text-gold hover:bg-gold/10 transition flex items-center gap-1">
-            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> GERİ DÖN
-          </a>
-        </div>
-      </header>
+<body id="top">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header><div class="wrap head">
+<a class="badge" href="/" aria-label="Anatolian Warriors · Ana sayfa"><img width="78" height="63" src="/handbook/assets/aw.svg" alt="Anatolian Warriors"></a>
+<button class="navbtn" id="navbtn" hidden aria-controls="nav" aria-expanded="false" aria-label="Menü"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6H21M3 12H21M3 18H21"/></svg></button>
+<nav id="nav" aria-label="Ana menü"><a href="/Hakkimizda.html">Yarışma</a><a href="/Ticketing.html">Seyirci rehberi</a><a href="/Sonuclar.html">Sonuçlar</a><a href="/anatolian-warriors-sponsorship.html">Sponsorluk</a><a href="/contactus.html">İletişim</a></nav>
+<div class="tools"><a class="btn red" href="/Regis.html">Sporcu kaydı<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a></div>
+</div></header>
+<main id="main">
+<section class="lead compact "><div class="visual" aria-hidden="true"><img width="768" height="512" fetchpriority="high" alt="" src="/aw27/shot-2.webp"></div><div class="wrap"><div class="intro"><p class="eye">İstanbul · 27 Ağustos – 3 Eylül 2027</p><h1>Bilgi ve <em>kurallar</em></h1><p class="sub">Yarışma formatını, sporcu el kitabını, seyirci bilgilerini ve yasal belgeleri burada bulabilirsin.</p><div class="actions"><a class="btn red" href="/handbook/?lang=tr">Sporcu el kitabı<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a><a class="textlink" href="/Hakkimizda.html#athletes">Sık sorulan sorular<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a></div></div></div></section>
+<section class="band "><div class="wrap"><div class="split"><div><p class="eye">Sporcu ve seyirci</p><h2>Yarışma rehberi</h2></div><div><div class="directory"><a href="/Hakkimizda.html"><b>Anatolian Warriors hakkında</b><span>Format, katılım koşulları ve eşleşme hesaplayıcı.</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a><a href="/handbook/?lang=tr"><b>Sporcu el kitabı</b><span>Sekiz dilde kurallar, takvim ve eşleşme tabloları.</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a><a href="/Ticketing.html"><b>Seyirci rehberi</b><span>Günlük program, bilet ve giriş bilgileri.</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a><a href="/Sonuclar.html"><b>Sonuçlar</b><span>Sporcu kodu ve ad ile parkur sonuçlarını ara.</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a><a href="/contactus.html"><b>İletişim</b><span>Organizasyon ekibine soru sor.</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a></div></div></div></div></section>
+<section class="band pale" id="belgeler"><div class="wrap"><div class="split"><div><p class="eye">Gizlilik ve biletler</p><h2>Belgeler</h2></div><div><div class="directory"><a href="/kvkk.html"><b>KVKK ve gizlilik</b><span>Kişisel veriler, haklar ve başvuru kanalları.</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a><a href="/MesafeliSatışSözleşmesi.html"><b>Mesafeli satış sözleşmesi</b><span>2027 bilet satış durumu.</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a><a href="/Teslimatveiade.html"><b>Teslimat ve iade</b><span>Biletle ilgili işlem ve destek bilgileri.</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a></div></div></div></div></section>
 
-      <section class="hero-bg pt-32 pb-10 text-center px-4">
-        <div class="relative z-10 max-w-4xl mx-auto">
-          <h1 class="font-oswald text-4xl md:text-5xl font-bold tracking-tight text-white mb-2 uppercase">Kurallar ve yasal bilgiler</h1>
-          <p class="text-xs text-gold tracking-widest font-medium uppercase">Anatolian Warriors · Yarışma kuralları ve sözleşme arşivi</p>
-        </div>
-      </section>
-
-      <div class="section-divider"></div>
-
-      <main class="max-w-6xl mx-auto px-4 py-16">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          
-          <div class="nav-card bg-charcoal border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="w-12 h-12 rounded-xl bg-gold/10 text-gold flex items-center justify-center mb-5">
-                <i data-lucide="book-open" class="w-6 h-6"></i>
-              </div>
-              <h2 class="font-oswald text-xl font-bold text-white mb-2 uppercase tracking-wide">Sporcu el kitabı 2027</h2>
-              <p class="text-sm text-gray-400 leading-relaxed mb-6">Yarışma kuralları, takvim ve eşleşme tabloları. Sekiz dilde okuyun veya indirin.</p>
-            </div>
-            <a href="/handbook/?lang=tr" class="w-full bg-slate hover:bg-gold hover:text-obsidian text-center text-sm font-semibold py-3 rounded-xl transition duration-300 flex items-center justify-center gap-2 group">
-              İncele <i data-lucide="chevron-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
-            </a>
-          </div>
-
-          <div class="nav-card bg-charcoal border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="w-12 h-12 rounded-xl bg-gold/10 text-gold flex items-center justify-center mb-5">
-                <i data-lucide="shield-check" class="w-6 h-6"></i>
-              </div>
-              <h2 class="font-oswald text-xl font-bold text-white mb-2 uppercase tracking-wide">Gizlilik Politikası</h2>
-              <p class="text-sm text-gray-400 leading-relaxed mb-6">Kişisel verilerinizin KVKK mevzuatına uygun olarak nasıl işlendiği ve korunduğu hakkında detaylı bilgi.</p>
-            </div>
-            <a href="/kvkk.html" class="w-full bg-slate hover:bg-gold hover:text-obsidian text-center text-sm font-semibold py-3 rounded-xl transition duration-300 flex items-center justify-center gap-2 group">
-              İncele <i data-lucide="chevron-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
-            </a>
-          </div>
-
-          <div class="nav-card bg-charcoal border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="w-12 h-12 rounded-xl bg-gold/10 text-gold flex items-center justify-center mb-5">
-                <i data-lucide="info" class="w-6 h-6"></i>
-              </div>
-              <h2 class="font-oswald text-xl font-bold text-white mb-2 uppercase tracking-wide">Hakkımızda</h2>
-              <p class="text-sm text-gray-400 leading-relaxed mb-6">Anatolian Warriors 2027 yarışma formatı, başvuru koşulları ve eşleşme tablosu.</p>
-            </div>
-            <a href="/Hakkimizda.html" class="w-full bg-slate hover:bg-gold hover:text-obsidian text-center text-sm font-semibold py-3 rounded-xl transition duration-300 flex items-center justify-center gap-2 group">
-              İncele <i data-lucide="chevron-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
-            </a>
-          </div>
-
-          <div class="nav-card bg-charcoal border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="w-12 h-12 rounded-xl bg-gold/10 text-gold flex items-center justify-center mb-5">
-                <i data-lucide="mail" class="w-6 h-6"></i>
-              </div>
-              <h2 class="font-oswald text-xl font-bold text-white mb-2 uppercase tracking-wide">İletişim</h2>
-              <p class="text-sm text-gray-400 leading-relaxed mb-6">Bilet işlemleri, destek talepleri ve kurumsal iş birlikleri için bizimle iletişime geçebileceğiniz kanallar.</p>
-            </div>
-            <a href="/contactus.html" class="w-full bg-slate hover:bg-gold hover:text-obsidian text-center text-sm font-semibold py-3 rounded-xl transition duration-300 flex items-center justify-center gap-2 group">
-              İncele <i data-lucide="chevron-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
-            </a>
-          </div>
-
-          <div class="nav-card bg-charcoal border border-gray-800 rounded-2xl p-6 flex flex-col justify-between lg:col-start-1">
-            <div>
-              <div class="w-12 h-12 rounded-xl bg-gold/10 text-gold flex items-center justify-center mb-5">
-                <i data-lucide="truck" class="w-6 h-6"></i>
-              </div>
-              <h2 class="font-oswald text-xl font-bold text-white mb-2 uppercase tracking-wide">Teslimat ve İade · 2026 Arşivi</h2>
-              <p class="text-sm text-gray-400 leading-relaxed mb-6">Dijital biletlerin e-posta ile anlık iletim süreçleri ve yasal iade/iptal yapılmama şartları.</p>
-            </div>
-            <a href="/Teslimatveiade.html" class="w-full bg-slate hover:bg-gold hover:text-obsidian text-center text-sm font-semibold py-3 rounded-xl transition duration-300 flex items-center justify-center gap-2 group">
-              İncele <i data-lucide="chevron-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
-            </a>
-          </div>
-
-          <div class="nav-card bg-charcoal border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
-            <div>
-              <div class="w-12 h-12 rounded-xl bg-gold/10 text-gold flex items-center justify-center mb-5">
-                <i data-lucide="file-text" class="w-6 h-6"></i>
-              </div>
-              <h2 class="font-oswald text-xl font-bold text-white mb-2 uppercase tracking-wide">Mesafeli Satış Sözleşmesi · 2026 Arşivi</h2>
-              <p class="text-sm text-gray-400 leading-relaxed mb-6">6502 sayılı Tüketicinin Korunması Kanunu uyarınca online bilet satın alım sözleşme şartları.</p>
-            </div>
-            <a href="/MesafeliSatışSözleşmesi.html" class="w-full bg-slate hover:bg-gold hover:text-obsidian text-center text-sm font-semibold py-3 rounded-xl transition duration-300 flex items-center justify-center gap-2 group">
-              İncele <i data-lucide="chevron-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
-            </a>
-          </div>
-
-        </div>
-      </main>
-    </div>
-
-    <footer class="py-6 text-center text-xs text-gray-600 border-t border-gold/5 bg-black/40 w-full shrink-0">
-      &copy; 2026 Anatolian Warriors. Tüm Hakları Saklıdır.
-    </footer>
-
-  </div>
-
-  <script>
-    // Initialize Lucide Icons
-    lucide.createIcons();
-  </script>
-</body>
-</html>
+</main>
+<footer><div class="wrap foot"><div><a class="badge" href="/" aria-label="Anatolian Warriors · Ana sayfa"><img width="78" height="63" src="/handbook/assets/aw.svg" alt="Anatolian Warriors"></a><p>İstanbul · 27 Ağustos – 3 Eylül 2027</p></div><div><h3>Yarışma</h3><a href="/Hakkimizda.html">Hakkımızda</a><a href="/Ticketing.html#schedule">Takvim</a><a href="/Sonuclar.html">Sonuçlar</a><a href="/Regis.html">Sporcu kaydı</a><a href="/handbook/?lang=tr">Sporcu el kitabı</a></div><div><h3>Organizasyon</h3><a href="/anatolian-warriors-sponsorship.html">Sponsorluk</a><a href="/Sponsorlar.html">İş ortakları</a><a href="/applytoSponsorluk.html">Sponsorluk başvurusu</a><a href="/Anatolian-Warriors-Team.html">Ekibe katıl</a><a href="/AmbassadorProgram.html">Elçi programı · EN</a></div><div><h3>İletişim</h3><a href="/contactus.html">Bize ulaş</a><a href="https://www.instagram.com/anatolianwarriors/">Instagram</a><a href="https://www.youtube.com/channel/UCIr1-NJeZUK73yXA0s6RzLw">YouTube</a><a href="https://tiktok.com/@anatolianwarriors">TikTok</a></div></div>
+<div class="wrap credits"><span>© Anatolian Warriors</span><a href="/kvkk.html">KVKK ve gizlilik</a><a href="/BilgiveKurallarMerkezi.html">Bilgi ve kurallar</a><a href="#top">Başa dön ↑</a></div></footer>
+</body></html>

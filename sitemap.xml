@@ -1,97 +1,115 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/</loc>
-  <lastmod>2026-12-22</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/En.html</loc>
-  <lastmod>2026-12-22</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/Regis.html</loc>
-  <lastmod>2026-12-22</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/contactus.html</loc>
-  <lastmod>2026-12-22</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/applytoSponsorluk.html</loc>
-  <lastmod>2026-04-07T10:36:51+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/Sponsorlar.html</loc>
-  <lastmod>2026-12-22</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/ENRegistration.html</loc>
-  <lastmod>2026-12-22</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/ENContactus.html</loc>
-  <lastmod>2026-12-22</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/AmbassadorProgram.html</loc>
-  <lastmod>2026-04-07T10:36:52+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/kvkk.html</loc>
-  <lastmod>2026-04-07T10:36:52+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/Hakkimizda.html</loc>
-  <lastmod>2026-12-22</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/PrivacyPolicy.html</loc>
-  <lastmod>2026-04-07T10:36:52+00:00</lastmod>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/AmbassadorApplication.html</loc>
-  <lastmod>2026-04-07T10:36:53+00:00</lastmod>
-  <priority>0.51</priority>
-</url>
-
-
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/Ticketing.html</loc>
-  <lastmod>2026-12-22</lastmod>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/Tickets-en.html</loc>
-  <lastmod>2026-12-22</lastmod>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/handbook/</loc>
-  <lastmod>2026-12-22</lastmod>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/anatolian-warriors-sponsorship.html</loc>
-  <lastmod>2026-12-22</lastmod>
-</url>
-<url>
-  <loc>https://www.anatolianwarriors.com.tr/BilgiveKurallarMerkezi.html</loc>
-  <lastmod>2026-12-22</lastmod>
-</url>
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/En.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Regis.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/ENRegistration.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/handbook/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/About-en.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/AmbassadorApplication.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/AmbassadorProgram.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Anatolian-Warriors-Team.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/BilgiveKurallarMerkezi.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/ENContactus.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Hakkimizda.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/MesafeliSat%C4%B1%C5%9FS%C3%B6zle%C5%9Fmesi.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Partners-en.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/PrivacyPolicy.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Results.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Sonuclar.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Sponsor-application-en.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Sponsorlar.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Sponsorship-en.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Teslimatveiade.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Ticketing.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/Tickets-en.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/anatolian-warriors-sponsorship.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/applytoSponsorluk.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/contactus.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/kvkk.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
 </urlset>

@@ -1,457 +1,70 @@
 <!doctype html>
-<html lang="en" class="h-full">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anatolian Ninja Warriors – Ambassador Application</title>
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Google reCAPTCHA v3 -->
-  <script src="https://www.google.com/recaptcha/api.js?render=6Lfq_aIsAAAAAHAsKLhnjEfRAJ05JIeHgDiNH7DY"></script>
-
-  <style>
-    html, body {
-      min-height: 100%;
-      margin: 0;
-      padding: 0;
-      scroll-behavior: smooth;
-      background: #0a0a0a;
-    }
-
-    body {
-      overflow-x: hidden;
-      color: white;
-      box-sizing: border-box;
-      background-image:
-        radial-gradient(circle at 20% 80%, rgba(220, 38, 38, 0.14) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(220, 38, 38, 0.08) 0%, transparent 50%),
-        radial-gradient(circle at 50% 50%, rgba(30, 30, 30, 1) 0%, rgba(10, 10, 10, 1) 100%);
-    }
-
-    .font-bebas { font-family: 'Bebas Neue', sans-serif; }
-    .font-rajdhani { font-family: 'Rajdhani', sans-serif; }
-
-    .text-gradient {
-      background: linear-gradient(135deg, #ffffff 0%, #ffd4d4 35%, #f87171 75%, #dc2626 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .glass-card {
-      background: linear-gradient(180deg, rgba(255,255,255,0.03) 0%, rgba(255,255,255,0.015) 100%);
-      border: 1px solid rgba(255,255,255,0.06);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.28);
-      border-radius: 24px;
-    }
-
-    .section-kicker {
-      font-family: 'Rajdhani', sans-serif;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: .24em;
-      text-transform: uppercase;
-      color: #f87171;
-    }
-
-    .section-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(2.2rem, 4vw, 4.2rem);
-      letter-spacing: .06em;
-      color: #fff;
-      line-height: 1;
-      margin-top: 8px;
-    }
-
-    .section-text {
-      font-family: 'Rajdhani', sans-serif;
-      color: rgba(226, 232, 240, 0.86);
-      font-size: 1.05rem;
-      line-height: 1.85;
-      margin-top: 14px;
-    }
-
-    .hero-wrap {
-      position: relative;
-      overflow: hidden;
-      border-radius: 28px;
-      border: 1px solid rgba(248, 113, 113, 0.16);
-      box-shadow:
-        0 0 0 1px rgba(248, 113, 113, 0.08) inset,
-        0 0 40px rgba(220, 38, 38, 0.16);
-      min-height: 360px;
-      background:
-        linear-gradient(to bottom, rgba(0,0,0,0.55), rgba(0,0,0,0.75)),
-        url('/images/ambassador-form-hero.jpg') center/cover no-repeat;
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      text-align: center;
-      padding: 64px 24px;
-      max-width: 980px;
-      margin: 0 auto;
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 10px 16px;
-      border-radius: 999px;
-      background: rgba(0,0,0,0.28);
-      border: 1px solid rgba(248,113,113,0.22);
-      color: rgba(254, 226, 226, 0.95);
-      font-family: 'Rajdhani', sans-serif;
-      font-weight: 800;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      font-size: 12px;
-      box-shadow: 0 0 20px rgba(0,0,0,0.22);
-    }
-
-    .hero-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(3rem, 8vw, 6.2rem);
-      letter-spacing: .08em;
-      line-height: 0.92;
-      margin-top: 16px;
-      color: #fff;
-      text-shadow: 0 3px 10px rgba(0,0,0,0.78);
-    }
-
-    .hero-brand {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(1.5rem, 3vw, 2.8rem);
-      letter-spacing: 0.18em;
-      color: rgba(255,255,255,0.96);
-      margin-top: 14px;
-      text-shadow: 0 2px 8px rgba(0,0,0,0.7);
-    }
-
-    .hero-sub {
-      font-family: 'Rajdhani', sans-serif;
-      font-size: clamp(1rem, 2.2vw, 1.35rem);
-      color: rgba(241,245,249,0.92);
-      font-weight: 700;
-      margin-top: 14px;
-      line-height: 1.8;
-      max-width: 840px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    .form-section-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 2rem;
-      letter-spacing: .05em;
-      color: #fff;
-      margin-bottom: 6px;
-    }
-
-    .form-section-sub {
-      font-family: 'Rajdhani', sans-serif;
-      color: rgba(226,232,240,0.78);
-      font-size: 1rem;
-      line-height: 1.8;
-    }
-
-    .field-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-      margin-top: 20px;
-    }
-
-    .field-full {
-      grid-column: 1 / -1;
-    }
-
-    label.field-label {
-      display: block;
-      font-family: 'Rajdhani', sans-serif;
-      font-weight: 800;
-      font-size: 0.98rem;
-      letter-spacing: .03em;
-      color: #fff;
-      margin-bottom: 8px;
-    }
-
-    .field-note {
-      display: block;
-      margin-top: 6px;
-      font-family: 'Rajdhani', sans-serif;
-      font-size: 0.9rem;
-      color: rgba(226,232,240,0.58);
-      line-height: 1.6;
-    }
-
-    input[type="text"],
-    input[type="email"],
-    input[type="number"],
-    input[type="date"],
-    input[type="url"],
-    input[type="tel"],
-    textarea,
-    select {
-      width: 100%;
-      border: 1px solid rgba(255,255,255,0.08);
-      background: rgba(0,0,0,0.28);
-      color: white;
-      border-radius: 16px;
-      padding: 14px 16px;
-      font-family: 'Rajdhani', sans-serif;
-      font-size: 1rem;
-      outline: none;
-      transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
-      box-sizing: border-box;
-    }
-
-    input::placeholder,
-    textarea::placeholder {
-      color: rgba(226,232,240,0.42);
-      padding: 15px;
-    }
-
-    input:focus,
-    textarea:focus,
-    select:focus {
-      border-color: rgba(248,113,113,0.45);
-      box-shadow: 0 0 0 3px rgba(220,38,38,0.14);
-      background: rgba(0,0,0,0.36);
-      padding: 15px;
-    }
-
-    textarea {
-      min-height: 130px;
-      resize: vertical;
-      padding: 15px;
-    }
-
-    .check-grid {
-      display: grid;
-      gap: 12px;
-      margin-top: 6px;
-    }
-
-    .option-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      padding: 12px 14px;
-      border: 1px solid rgba(255,255,255,0.06);
-      border-radius: 16px;
-      background: rgba(255,255,255,0.02);
-      font-family: 'Rajdhani', sans-serif;
-      color: rgba(241,245,249,0.92);
-      font-weight: 700;
-      line-height: 1.6;
-    }
-
-    .option-item input[type="checkbox"] {
-      width: auto;
-      margin-top: 2px;
-      accent-color: #dc2626;
-      transform: scale(1.1);
-    }
-
-    .upload-box {
-      border: 1px dashed rgba(248,113,113,0.32);
-      background: rgba(220,38,38,0.04);
-      border-radius: 18px;
-      padding: 18px;
-    }
-
-    .upload-box input[type="file"] {
-      width: 100%;
-      font-family: 'Rajdhani', sans-serif;
-      color: rgba(241,245,249,0.86);
-      background: transparent;
-      border: none;
-      padding: 0;
-    }
-
-    .submit-wrap {
-      text-align: center;
-      padding: 28px;
-      border-radius: 24px;
-      background: linear-gradient(180deg, rgba(127, 29, 29, 0.18) 0%, rgba(17, 24, 39, 0.45) 100%);
-      border: 1px solid rgba(248, 113, 113, 0.16);
-    }
-
-    .submit-btn {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      font-family: 'Rajdhani', sans-serif;
-      font-weight: 800;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      padding: 16px 28px;
-      border-radius: 16px;
-      background: linear-gradient(90deg, rgba(185,28,28,1) 0%, rgba(239,68,68,1) 100%);
-      color: white;
-      border: 1px solid rgba(252,165,165,0.26);
-      text-decoration: none;
-      box-shadow: 0 14px 30px rgba(220,38,38,0.22);
-      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease, opacity .2s ease;
-      cursor: pointer;
-    }
-
-    .submit-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 18px 36px rgba(220,38,38,0.30);
-      border-color: rgba(254,202,202,0.42);
-    }
-
-    .submit-btn:disabled {
-      opacity: .65;
-      cursor: not-allowed;
-      transform: none;
-    }
-
-    .alert-box {
-      padding: 16px 18px;
-      border-radius: 18px;
-      border: 1px solid rgba(248,113,113,0.18);
-      background: rgba(127,29,29,0.10);
-      color: rgba(254,226,226,0.94);
-      font-family: 'Rajdhani', sans-serif;
-      font-weight: 700;
-      line-height: 1.8;
-    }
-
-    .success-box,
-    .error-box,
-    .loading-box {
-      display: none;
-      margin-top: 22px;
-      padding: 22px;
-      border-radius: 20px;
-    }
-
-    .success-box.show,
-    .error-box.show,
-    .loading-box.show {
-      display: block;
-    }
-
-    .success-box {
-      border: 1px solid rgba(74, 222, 128, 0.22);
-      background: rgba(34,197,94,0.08);
-    }
-
-    .error-box {
-      border: 1px solid rgba(248,113,113,0.22);
-      background: rgba(220,38,38,0.08);
-    }
-
-    .loading-box {
-      border: 1px solid rgba(96,165,250,0.22);
-      background: rgba(59,130,246,0.08);
-    }
-
-    .footer-style {
-      border-top: 1px solid rgba(255,255,255,0.06);
-      background: rgba(0,0,0,0.35);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-    }
-
-    .hp-field {
-      position: absolute !important;
-      left: -9999px !important;
-      width: 1px !important;
-      height: 1px !important;
-      opacity: 0 !important;
-      pointer-events: none !important;
-    }
-
-    @media (max-width: 860px) {
-      .field-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ambassador application | Anatolian Warriors 2027</title>
+<meta name="description" content="Tell us about your sport, your audience and what you would like to create. To compete, also complete athlete registration.">
+<meta name="theme-color" content="#101012">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Ambassador application | Anatolian Warriors 2027">
+<meta property="og:description" content="Tell us about your sport, your audience and what you would like to create. To compete, also complete athlete registration.">
+<meta property="og:url" content="https://www.anatolianwarriors.com.tr/AmbassadorApplication.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<link rel="icon" href="/handbook/assets/aw.svg" type="image/svg+xml">
+<link rel="preload" href="/handbook/assets/oswald.woff2" as="font" crossorigin>
+<link rel="stylesheet" href="/aw27/site.css">
+<link rel="canonical" href="https://www.anatolianwarriors.com.tr/AmbassadorApplication.html">
+<script async src="https://www.google.com/recaptcha/api.js?render=6Lfq_aIsAAAAAHAsKLhnjEfRAJ05JIeHgDiNH7DY"></script>
+<script src="/aw27/site.js" defer></script>
+<script src="/aw27/ambassador.js" defer></script>
 </head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap head">
+<a class="badge" href="/En.html" aria-label="Anatolian Warriors · Home"><img width="78" height="63" src="/handbook/assets/aw.svg" alt="Anatolian Warriors"></a>
+<button class="navbtn" id="navbtn" hidden aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6H21M3 12H21M3 18H21"/></svg></button>
+<nav id="nav" aria-label="Main navigation"><a href="/About-en.html">Competition</a><a href="/Tickets-en.html">Spectators</a><a href="/Results.html">Results</a><a href="/Sponsorship-en.html">Sponsorship</a><a href="/ENContactus.html">Contact</a></nav>
+<div class="tools"><a class="btn red" href="/ENRegistration.html">Register<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a></div>
+</div></header>
+<main id="main">
+<section class="lead  plain"><div class="pattern" aria-hidden="true"></div><div class="wrap"><div class="intro"><p class="eye">Istanbul · 27 August – 3 September 2027</p><h1>Ambassador <em>application</em></h1><p class="sub">Tell us about your sport, your audience and what you would like to create. To compete, also complete athlete registration.</p><div class="actions"><a class="textlink" href="/AmbassadorProgram.html">Program details<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a><a class="textlink" href="/ENRegistration.html">Athlete registration<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a></div></div></div></section>
+<section class="band legal" id="application"><div class="wrap"><div class="split"><div><div class="aside"><p class="eye">Nine sections</p><h2>Application steps</h2><ol class="contents"><li><a href="#part-1">1. Personal information</a></li><li><a href="#part-2">2. Contact details</a></li><li><a href="#part-3">3. Sporting background</a></li><li><a href="#part-4">4. Your proposal</a></li><li><a href="#part-5">5. Social media</a></li><li><a href="#part-6">6. Travel and participation</a></li><li><a href="#part-7">7. Photos and videos</a></li><li><a href="#part-8">8. Support preferences</a></li><li><a href="#part-9">9. Agreements and consent</a></li></ol><div class="actions"><a class="textlink" href="/AmbassadorProgram.html">Program details<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"/></svg></a></div></div></div><div><p class="hint">Fields marked * are required. <a href="/PrivacyPolicy.html" target="_blank" rel="noopener">Privacy notice ↗</a></p><noscript><p class="note">This form requires JavaScript. You can also get in touch by email.</p></noscript><form class="amb" id="ambassadorForm" novalidate method="post">
+        
 
-<body>
-  <section class="px-4 md:px-8 pt-6 pb-8">
-    <div class="max-w-7xl mx-auto">
-      <div class="hero-wrap">
-        <div class="hero-content">
-          <div class="hero-badge">Elite • International • VIP Experience</div>
-          <h1 class="hero-title text-gradient">Apply for the Ambassador Program</h1>
-          <div class="hero-brand">ANATOLIAN WARRIORS</div>
-          <p class="hero-sub">
-            Welcome to the official Ambassador Program of Anatolian Warriors.
-            This program is designed for elite athletes who want more than just competing — those who seek
-            <strong>international exposure, unique experiences, and global recognition</strong>.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
+        
 
-  <section class="px-4 md:px-8 pb-16">
-    <div class="max-w-5xl mx-auto">
-      <form class="glass-card p-6 md:p-10 space-y-10" id="ambassadorForm" novalidate>
-        <div>
-          <div class="section-kicker">Official Application</div>
-          <h2 class="section-title">Ambassador Application Form</h2>
-          <p class="section-text">
-            Selected ambassadors will not only compete, but also become part of a <strong>VIP Athlete Experience in Türkiye</strong>.
-          </p>
-          <div class="alert-box mt-5">
-            ⚠️ Important: Ambassador spots are limited and applications will be carefully reviewed by our team.
-          </div>
-        </div>
-
-        <div>
-          <div class="form-section-title">Before You Apply</div>
-          <p class="form-section-sub">
-            Please complete the form carefully and provide accurate information.
-            Submitting this form does <strong>not guarantee selection</strong>. All applications are subject to evaluation.
-          </p>
-        </div>
-
-        <input type="text" name="website_hp" id="website_hp" class="hp-field" tabindex="-1" autocomplete="off">
+        <input type="text" name="website_hp" id="website_hp" class="hp-field" tabindex="-1" autocomplete="off" aria-label="Leave blank">
         <input type="hidden" name="submitSeconds" id="submitSeconds">
         <input type="hidden" name="recaptchaToken" id="recaptchaToken">
 
         <div>
-          <div class="form-section-title">1. Personal Information</div>
+          <h2 class="form-section-title" id="part-1">1. Personal information</h2>
           <div class="field-grid">
             <div>
-              <label class="field-label">Full Name</label>
-              <input type="text" name="full_name" placeholder="Enter your full name" required>
+              <label class="field-label mandatory" for="full_name">Full Name</label>
+              <input type="text" name="full_name" placeholder="Enter your full name" required id="full_name" autocomplete="name">
             </div>
 
             <div>
-              <label class="field-label">Preferred Name (for media/public use)</label>
-              <input type="text" name="preferred_name" placeholder="Enter preferred name">
+              <label class="field-label" for="preferred_name">Preferred Name (for media/public use)</label>
+              <input type="text" name="preferred_name" placeholder="Enter preferred name" id="preferred_name">
             </div>
 
             <div>
-              <label class="field-label">Date of Birth</label>
-              <input type="date" name="date_of_birth" required>
+              <label class="field-label mandatory" for="date_of_birth">Date of Birth</label>
+              <input type="date" name="date_of_birth" required id="date_of_birth" autocomplete="bday">
             </div>
 
             <div>
-              <label class="field-label">Age</label>
-              <input type="number" name="age" min="1" placeholder="Enter your age" required>
+              <label class="field-label mandatory" for="age">Age</label>
+              <input type="number" name="age" min="1" placeholder="Enter your age" required id="age">
             </div>
 
             <div>
-              <label class="field-label">Gender</label>
-              <select name="gender" required>
+              <label class="field-label mandatory" for="gender">Gender</label>
+              <select name="gender" required id="gender">
                 <option value="">Select gender</option>
                 <option>Male</option>
                 <option>Female</option>
@@ -460,53 +73,53 @@
             </div>
 
             <div>
-              <label class="field-label">Nationality</label>
-              <input type="text" name="nationality" placeholder="Enter your nationality" required>
+              <label class="field-label mandatory" for="nationality">Nationality</label>
+              <input type="text" name="nationality" placeholder="Enter your nationality" required id="nationality">
             </div>
 
             <div>
-              <label class="field-label">Country of Residence</label>
-              <input type="text" name="country_residence" placeholder="Enter your country" required>
+              <label class="field-label mandatory" for="country_residence">Country of Residence</label>
+              <input type="text" name="country_residence" placeholder="Enter your country" required id="country_residence">
             </div>
 
             <div>
-              <label class="field-label">City of Residence</label>
-              <input type="text" name="city_residence" placeholder="Enter your city" required>
-            </div>
-          </div>
-        </div>
-
-        <div>
-          <div class="form-section-title">2. Contact Information</div>
-          <div class="field-grid">
-            <div>
-              <label class="field-label">Email Address</label>
-              <input type="email" name="email" placeholder="Enter your email address" required>
-            </div>
-
-            <div>
-              <label class="field-label">WhatsApp Number (with country code)</label>
-              <input type="tel" name="whatsapp" placeholder="+90..." required>
-            </div>
-
-            <div>
-              <label class="field-label">Instagram Profile Link</label>
-              <input type="url" name="instagram" placeholder="https://instagram.com/yourprofile" required>
-            </div>
-
-            <div>
-              <label class="field-label">Other Social Media / Website (optional)</label>
-              <input type="url" name="website" placeholder="https://yourwebsite.com">
+              <label class="field-label mandatory" for="city_residence">City of Residence</label>
+              <input type="text" name="city_residence" placeholder="Enter your city" required id="city_residence" autocomplete="address-level2">
             </div>
           </div>
         </div>
 
         <div>
-          <div class="form-section-title">3. Athletic Background</div>
+          <h2 class="form-section-title" id="part-2">2. Contact details</h2>
           <div class="field-grid">
             <div>
-              <label class="field-label">Primary Sport Discipline</label>
-              <select name="discipline" required>
+              <label class="field-label mandatory" for="email">Email Address</label>
+              <input type="email" name="email" placeholder="Enter your email address" required id="email" autocomplete="email">
+            </div>
+
+            <div>
+              <label class="field-label mandatory" for="whatsapp">WhatsApp Number (with country code)</label>
+              <input type="tel" name="whatsapp" placeholder="+90..." required id="whatsapp" autocomplete="tel">
+            </div>
+
+            <div>
+              <label class="field-label mandatory" for="instagram">Instagram Profile Link</label>
+              <input type="url" name="instagram" placeholder="https://instagram.com/yourprofile" required id="instagram">
+            </div>
+
+            <div>
+              <label class="field-label" for="website">Other Social Media / Website (optional)</label>
+              <input type="url" name="website" placeholder="https://yourwebsite.com" id="website">
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="form-section-title" id="part-3">3. Sporting background</h2>
+          <div class="field-grid">
+            <div>
+              <label class="field-label mandatory" for="discipline">Primary Sport Discipline</label>
+              <select name="discipline" required id="discipline">
                 <option value="">Select discipline</option>
                 <option>Ninja</option>
                 <option>OCR (Obstacle Course Racing)</option>
@@ -520,18 +133,18 @@
             </div>
 
             <div>
-              <label class="field-label">If "Other", please specify</label>
-              <input type="text" name="discipline_other" placeholder="Specify discipline">
+              <label class="field-label" for="discipline_other">If "Other", please specify</label>
+              <input type="text" name="discipline_other" placeholder="Specify discipline" id="discipline_other">
             </div>
 
             <div>
-              <label class="field-label">Years of Athletic Experience</label>
-              <input type="number" name="experience_years" min="0" placeholder="Enter years of experience" required>
+              <label class="field-label mandatory" for="experience_years">Years of Athletic Experience</label>
+              <input type="number" name="experience_years" min="0" placeholder="Enter years of experience" required id="experience_years">
             </div>
 
             <div>
-              <label class="field-label">Current Level</label>
-              <select name="current_level" required>
+              <label class="field-label mandatory" for="current_level">Current Level</label>
+              <select name="current_level" required id="current_level">
                 <option value="">Select current level</option>
                 <option>Professional</option>
                 <option>Semi-professional</option>
@@ -541,13 +154,13 @@
             </div>
 
             <div class="field-full">
-              <label class="field-label">Key Achievements / Competition Results</label>
-              <textarea name="achievements" placeholder="Write your most important achievements"></textarea>
+              <label class="field-label" for="achievements">Key Achievements / Competition Results</label>
+              <textarea name="achievements" placeholder="Write your most important achievements" id="achievements" rows="3"></textarea>
             </div>
 
             <div>
-              <label class="field-label">Have you participated in international competitions?</label>
-              <select name="international_competitions" required>
+              <label class="field-label mandatory" for="international_competitions">Have you participated in international competitions?</label>
+              <select name="international_competitions" required id="international_competitions">
                 <option value="">Select one</option>
                 <option>Yes</option>
                 <option>No</option>
@@ -555,33 +168,33 @@
             </div>
 
             <div class="field-full">
-              <label class="field-label">If yes, please list them</label>
-              <textarea name="international_competitions_list" placeholder="List international competitions"></textarea>
+              <label class="field-label" for="international_competitions_list">If yes, please list them</label>
+              <textarea name="international_competitions_list" placeholder="List international competitions" id="international_competitions_list" rows="3"></textarea>
             </div>
           </div>
         </div>
 
         <div>
-          <div class="form-section-title">4. Ambassador Evaluation</div>
+          <h2 class="form-section-title" id="part-4">4. Your proposal</h2>
           <div class="field-grid">
             <div class="field-full">
-              <label class="field-label">Why do you want to become an Ambassador for Anatolian Warriors?</label>
-              <textarea name="why_ambassador" placeholder="Tell us why you want to join"></textarea>
+              <label class="field-label" for="why_ambassador">Why do you want to become an Ambassador for Anatolian Warriors?</label>
+              <textarea name="why_ambassador" placeholder="Tell us why you want to join" id="why_ambassador" rows="3"></textarea>
             </div>
 
             <div class="field-full">
-              <label class="field-label">Why do you believe you are a strong candidate?</label>
-              <textarea name="strong_candidate" placeholder="Tell us why you are a strong fit"></textarea>
+              <label class="field-label" for="strong_candidate">Why do you believe you are a strong candidate?</label>
+              <textarea name="strong_candidate" placeholder="Tell us why you are a strong fit" id="strong_candidate" rows="3"></textarea>
             </div>
 
             <div class="field-full">
-              <label class="field-label">How can you help promote this competition in your country or audience?</label>
-              <textarea name="promotion_plan" placeholder="Describe how you can help promote the competition"></textarea>
+              <label class="field-label" for="promotion_plan">How can you help promote this competition in your country or audience?</label>
+              <textarea name="promotion_plan" placeholder="Describe how you can help promote the competition" id="promotion_plan" rows="3"></textarea>
             </div>
 
             <div>
-              <label class="field-label">Do you have experience working with brands or sponsors?</label>
-              <select name="brand_experience" required>
+              <label class="field-label mandatory" for="brand_experience">Do you have experience working with brands or sponsors?</label>
+              <select name="brand_experience" required id="brand_experience">
                 <option value="">Select one</option>
                 <option>Yes</option>
                 <option>No</option>
@@ -589,23 +202,23 @@
             </div>
 
             <div class="field-full">
-              <label class="field-label">If yes, please explain</label>
-              <textarea name="brand_experience_details" placeholder="Explain your brand or sponsor experience"></textarea>
+              <label class="field-label" for="brand_experience_details">If yes, please explain</label>
+              <textarea name="brand_experience_details" placeholder="Explain your brand or sponsor experience" id="brand_experience_details" rows="3"></textarea>
             </div>
           </div>
         </div>
 
         <div>
-          <div class="form-section-title">5. Social Presence & Content</div>
+          <h2 class="form-section-title" id="part-5">5. Social media</h2>
           <div class="field-grid">
             <div>
-              <label class="field-label">Approximate number of Instagram followers</label>
-              <input type="number" name="followers" min="0" placeholder="Enter follower count">
+              <label class="field-label" for="followers">Approximate number of Instagram followers</label>
+              <input type="number" name="followers" min="0" placeholder="Enter follower count" id="followers">
             </div>
 
             <div>
-              <label class="field-label">Are you able to create high-quality video content?</label>
-              <select name="video_quality" required>
+              <label class="field-label mandatory" for="video_quality">Are you able to create high-quality video content?</label>
+              <select name="video_quality" required id="video_quality">
                 <option value="">Select one</option>
                 <option>Yes</option>
                 <option>Partially</option>
@@ -614,8 +227,8 @@
             </div>
 
             <div>
-              <label class="field-label">Are you willing to publish content about the competition as an ambassador?</label>
-              <select name="publish_content" required>
+              <label class="field-label mandatory" for="publish_content">Are you willing to publish content about the competition as an ambassador?</label>
+              <select name="publish_content" required id="publish_content">
                 <option value="">Select one</option>
                 <option>Yes</option>
                 <option>Depends on agreement</option>
@@ -623,8 +236,8 @@
               </select>
             </div>
 
-            <div class="field-full">
-              <label class="field-label">What type of content do you usually create?</label>
+            <fieldset class="field-full">
+              <legend class="field-label">What type of content do you usually create?</legend>
               <div class="check-grid">
                 <label class="option-item"><input type="checkbox" name="content_type" value="Reels"> <span>Reels</span></label>
                 <label class="option-item"><input type="checkbox" name="content_type" value="Stories"> <span>Stories</span></label>
@@ -633,16 +246,16 @@
                 <label class="option-item"><input type="checkbox" name="content_type" value="Competition content"> <span>Competition content</span></label>
                 <label class="option-item"><input type="checkbox" name="content_type" value="Lifestyle content"> <span>Lifestyle content</span></label>
               </div>
-            </div>
+            </fieldset>
           </div>
         </div>
 
         <div>
-          <div class="form-section-title">6. Travel & Participation</div>
+          <h2 class="form-section-title" id="part-6">6. Travel and participation</h2>
           <div class="field-grid">
             <div>
-              <label class="field-label">Do you have a valid passport?</label>
-              <select name="passport" required>
+              <label class="field-label mandatory" for="passport">Do you have a valid passport?</label>
+              <select name="passport" required id="passport">
                 <option value="">Select one</option>
                 <option>Yes</option>
                 <option>No</option>
@@ -651,8 +264,8 @@
             </div>
 
             <div>
-              <label class="field-label">Are you available for international travel during the event period?</label>
-              <select name="travel_available" required>
+              <label class="field-label mandatory" for="travel_available">Are you available for international travel during the event period?</label>
+              <select name="travel_available" required id="travel_available">
                 <option value="">Select one</option>
                 <option>Yes</option>
                 <option>Probably</option>
@@ -661,8 +274,8 @@
             </div>
 
             <div>
-              <label class="field-label">Are you willing to participate in media activities and official programs?</label>
-              <select name="media_participation" required>
+              <label class="field-label mandatory" for="media_participation">Are you willing to participate in media activities and official programs?</label>
+              <select name="media_participation" required id="media_participation">
                 <option value="">Select one</option>
                 <option>Yes</option>
                 <option>No</option>
@@ -670,8 +283,8 @@
             </div>
 
             <div>
-              <label class="field-label">Do you agree to follow the rules and guidelines of Anatolian Warriors?</label>
-              <select name="rules_agreement" required>
+              <label class="field-label mandatory" for="rules_agreement">Do you agree to follow the rules and guidelines of Anatolian Warriors?</label>
+              <select name="rules_agreement" required id="rules_agreement">
                 <option value="">Select one</option>
                 <option>Yes</option>
                 <option>No</option>
@@ -681,10 +294,10 @@
         </div>
 
         <div>
-          <div class="form-section-title">7. Required Materials</div>
-          <div class="field-grid">
+          <h2 class="form-section-title" id="part-7">7. Photos and videos</h2>
+          <p class="hint">Add files or links to your own work. Please leave out identity documents and private travel records.</p><div class="field-grid">
             <div>
-              <label class="field-label">Upload a professional photo</label>
+              <label class="field-label" for="photo">Upload a professional photo</label>
               <div class="upload-box">
                 <input type="file" id="photo" name="photo" accept="image/*">
                 <span class="field-note">Recommended: JPG/PNG, max 10 MB</span>
@@ -692,7 +305,7 @@
             </div>
 
             <div>
-              <label class="field-label">Upload a training video</label>
+              <label class="field-label" for="training_video">Upload a training video</label>
               <div class="upload-box">
                 <input type="file" id="training_video" name="training_video" accept="video/*">
                 <span class="field-note">Recommended: MP4/MOV, max 25 MB</span>
@@ -700,7 +313,7 @@
             </div>
 
             <div>
-              <label class="field-label">Upload a short introduction video</label>
+              <label class="field-label" for="intro_video">Upload a short introduction video</label>
               <div class="upload-box">
                 <input type="file" id="intro_video" name="intro_video" accept="video/*">
                 <span class="field-note">Recommended: MP4/MOV, max 25 MB</span>
@@ -708,30 +321,30 @@
             </div>
 
             <div>
-              <label class="field-label">Additional links (YouTube / Drive / Instagram / etc.)</label>
-              <textarea name="additional_links" placeholder="Paste any useful links"></textarea>
+              <label class="field-label" for="additional_links">Additional links (YouTube / Drive / Instagram / etc.)</label>
+              <textarea name="additional_links" placeholder="Paste any useful links" id="additional_links" rows="3"></textarea>
             </div>
           </div>
         </div>
 
         <div>
-          <div class="form-section-title">8. Preferred Support & Experience</div>
-          <div class="field-grid">
-            <div class="field-full">
-              <label class="field-label">Which type of support is most valuable to you?</label>
+          <h2 class="form-section-title" id="part-8">8. Support preferences</h2>
+          <p class="hint">These are preferences only. Any support must be agreed separately.</p><div class="field-grid">
+            <fieldset class="field-full">
+              <legend class="field-label">Which type of support is most valuable to you?</legend>
               <div class="check-grid">
                 <label class="option-item"><input type="checkbox" name="support_type" value="Airport VIP transfer"> <span>Airport VIP transfer</span></label>
                 <label class="option-item"><input type="checkbox" name="support_type" value="Hotel accommodation"> <span>Hotel accommodation</span></label>
-                <label class="option-item"><input type="checkbox" name="support_type" value="Türkiye cultural & city experience"> <span>Türkiye cultural & city experience</span></label>
+                <label class="option-item"><input type="checkbox" name="support_type" value="Türkiye cultural &amp; city experience"> <span>Türkiye cultural &amp; city experience</span></label>
                 <label class="option-item"><input type="checkbox" name="support_type" value="Professional media exposure"> <span>Professional media exposure</span></label>
                 <label class="option-item"><input type="checkbox" name="support_type" value="Personal brand growth"> <span>Personal brand growth</span></label>
                 <label class="option-item"><input type="checkbox" name="support_type" value="Sponsor connections"> <span>Sponsor connections</span></label>
-                <label class="option-item"><input type="checkbox" name="support_type" value="Competition priority scheduling"> <span>Competition priority scheduling</span></label>
+                
               </div>
-            </div>
+            </fieldset>
 
-            <div class="field-full">
-              <label class="field-label">Which experience excites you the most?</label>
+            <fieldset class="field-full">
+              <legend class="field-label">Which experience excites you the most?</legend>
               <div class="check-grid">
                 <label class="option-item"><input type="checkbox" name="experience_type" value="Istanbul VIP Experience"> <span>Istanbul VIP Experience</span></label>
                 <label class="option-item"><input type="checkbox" name="experience_type" value="Cultural Tour in Türkiye"> <span>Cultural Tour in Türkiye</span></label>
@@ -739,26 +352,26 @@
                 <label class="option-item"><input type="checkbox" name="experience_type" value="Global Media Exposure"> <span>Global Media Exposure</span></label>
                 <label class="option-item"><input type="checkbox" name="experience_type" value="Sponsored Athlete Experience"> <span>Sponsored Athlete Experience</span></label>
               </div>
-            </div>
+            </fieldset>
 
             <div class="field-full">
-              <label class="field-label">Do you have any suggestions to improve the Ambassador Program?</label>
-              <textarea name="suggestions" placeholder="Share your ideas"></textarea>
+              <label class="field-label" for="suggestions">Do you have any suggestions to improve the Ambassador Program?</label>
+              <textarea name="suggestions" placeholder="Share your ideas" id="suggestions" rows="3"></textarea>
             </div>
           </div>
         </div>
 
         <div>
-          <div class="form-section-title">9. Agreement & Consent</div>
-          <div class="check-grid mt-5">
+          <h2 class="form-section-title" id="part-9">9. Agreements and consent</h2>
+          <p class="hint"><a href="/PrivacyPolicy.html" target="_blank" rel="noopener">Privacy notice ↗</a> · Please review the permissions before submitting.</p><div class="check-grid mt-5">
             <label class="option-item">
               <input type="checkbox" name="confirm_accuracy" required>
               <span>I confirm that the information provided is accurate.</span>
             </label>
 
             <label class="option-item">
-              <input type="checkbox" name="promo_usage" required>
-              <span>I agree that my submitted content (photos/videos) may be used by Anatolian Warriors for promotional purposes.</span>
+              <input type="checkbox" name="promo_usage">
+              <span>I allow Anatolian Warriors to use the photos and videos I submit to promote the event. (Optional)</span>
             </label>
 
             <label class="option-item">
@@ -768,283 +381,13 @@
           </div>
         </div>
 
-        <div class="submit-wrap">
-          <div class="section-kicker">Submit Section</div>
-          <h3 class="section-title">Ready to represent your country?</h3>
-          <p class="section-text max-w-3xl mx-auto">
-            Become part of an international movement and experience Türkiye like never before.
-          </p>
+        
+      <div class="submit-wrap"><button class="btn red" type="submit" id="submitBtn" disabled>Submit application<svg aria-hidden="true" width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20 M13 5L20 12L13 19"></path></svg></button>
+<p id="loadingMessage" class="status" role="status">Uploading your application…</p>
+<p id="successMessage" class="status" role="status">Application received. The team will contact you by email or WhatsApp if you are shortlisted.</p>
+<p id="errorMessage" class="status error" role="alert"><span id="errorText"></span> <a href="/ENContactus.html">Contact the team</a></p></div></form></div></div></div></section>
 
-          <button type="submit" class="submit-btn mt-6" id="submitBtn">
-            👉 Submit Ambassador Application
-          </button>
-
-          <div id="loadingMessage" class="loading-box">
-            <div class="font-bebas text-4xl tracking-[0.08em] text-white">Submitting...</div>
-            <p class="section-text mt-3 mb-0">
-              Please wait while we upload your application.
-            </p>
-          </div>
-
-          <div id="successMessage" class="success-box">
-            <div class="font-bebas text-4xl tracking-[0.08em] text-white">Thank You!</div>
-            <p class="section-text mt-3 mb-0">
-              Your application has been successfully submitted.
-            </p>
-            <p class="section-text mt-2 mb-0">
-              If you are shortlisted, our team will contact you via email or WhatsApp.
-            </p>
-            <p class="section-text mt-2 mb-0">
-              Due to limited ambassador slots, selection is highly competitive.
-            </p>
-          </div>
-
-          <div id="errorMessage" class="error-box">
-            <div class="font-bebas text-4xl tracking-[0.08em] text-white">Submission Failed</div>
-            <p class="section-text mt-3 mb-0" id="errorText">
-              Something went wrong. Please try again.
-            </p>
-          </div>
-        </div>
-      </form>
-    </div>
-  </section>
-
-  <footer class="footer-style py-6 px-6">
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-      <div class="font-rajdhani text-sm text-gray-400 tracking-wide">
-        © 2026 Anatolian Warriors. All rights reserved.
-      </div>
-      <div class="font-rajdhani text-sm text-gray-500 tracking-wide text-center md:text-right">
-        Ambassador Application Form • Elite international athlete experience
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwaSE1hwWRN8XJsBe145NDixmUUsMshjfaa2q5cBo3aEVG-YzDqbIMjsiQuNjRMymck/exec";
-    const RECAPTCHA_SITE_KEY = "6Lfq_aIsAAAAAHAsKLhnjEfRAJ05JIeHgDiNH7DY";
-
-    const form = document.getElementById("ambassadorForm");
-    const successMessage = document.getElementById("successMessage");
-    const errorMessage = document.getElementById("errorMessage");
-    const errorText = document.getElementById("errorText");
-    const loadingMessage = document.getElementById("loadingMessage");
-    const submitBtn = document.getElementById("submitBtn");
-    const submitSecondsField = document.getElementById("submitSeconds");
-    const recaptchaTokenField = document.getElementById("recaptchaToken");
-
-    const pageLoadTime = Date.now();
-
-    const FILE_LIMITS = {
-      photo: 10 * 1024 * 1024,
-      training_video: 25 * 1024 * 1024,
-      intro_video: 25 * 1024 * 1024
-    };
-
-    function showLoading(state) {
-      if (state) {
-        loadingMessage.classList.add("show");
-        submitBtn.disabled = true;
-      } else {
-        loadingMessage.classList.remove("show");
-        submitBtn.disabled = false;
-      }
-    }
-
-    function showSuccess() {
-      errorMessage.classList.remove("show");
-      successMessage.classList.add("show");
-      successMessage.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
-
-    function showError(message) {
-      successMessage.classList.remove("show");
-      errorText.textContent = message || "Something went wrong. Please try again.";
-      errorMessage.classList.add("show");
-      errorMessage.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
-
-    function validateFiles() {
-      const photo = document.getElementById("photo").files[0];
-      const trainingVideo = document.getElementById("training_video").files[0];
-      const introVideo = document.getElementById("intro_video").files[0];
-
-      if (photo && photo.size > FILE_LIMITS.photo) {
-        throw new Error("Professional photo file is too large. Max 10 MB.");
-      }
-      if (trainingVideo && trainingVideo.size > FILE_LIMITS.training_video) {
-        throw new Error("Training video file is too large. Max 25 MB.");
-      }
-      if (introVideo && introVideo.size > FILE_LIMITS.intro_video) {
-        throw new Error("Introduction video file is too large. Max 25 MB.");
-      }
-    }
-
-    function fileToBase64(file) {
-      return new Promise((resolve, reject) => {
-        if (!file) {
-          resolve(null);
-          return;
-        }
-
-        const reader = new FileReader();
-        reader.onload = () => {
-          const result = reader.result || "";
-          const base64 = String(result).split(",")[1] || "";
-          resolve({
-            name: file.name,
-            mimeType: file.type || "application/octet-stream",
-            base64: base64
-          });
-        };
-        reader.onerror = () => reject(new Error("File reading failed."));
-        reader.readAsDataURL(file);
-      });
-    }
-
-    function getMultiValues(name) {
-      return Array.from(document.querySelectorAll(`input[name="${name}"]:checked`)).map(el => el.value);
-    }
-
-    async function getRecaptchaToken() {
-      if (!window.grecaptcha) {
-        throw new Error("reCAPTCHA could not be loaded.");
-      }
-
-      return new Promise((resolve, reject) => {
-        grecaptcha.ready(async () => {
-          try {
-            const token = await grecaptcha.execute(RECAPTCHA_SITE_KEY, { action: "ambassador_submit" });
-            resolve(token);
-          } catch (err) {
-            reject(new Error("reCAPTCHA token could not be generated."));
-          }
-        });
-      });
-    }
-
-    async function buildPayload() {
-      validateFiles();
-
-      const photoFile = document.getElementById("photo").files[0];
-      const trainingVideoFile = document.getElementById("training_video").files[0];
-      const introVideoFile = document.getElementById("intro_video").files[0];
-
-      const [photo, trainingVideo, introVideo] = await Promise.all([
-        fileToBase64(photoFile),
-        fileToBase64(trainingVideoFile),
-        fileToBase64(introVideoFile)
-      ]);
-
-      const recaptchaToken = await getRecaptchaToken();
-      recaptchaTokenField.value = recaptchaToken;
-      submitSecondsField.value = Math.floor((Date.now() - pageLoadTime) / 1000);
-
-      const fd = new FormData(form);
-
-      return {
-        full_name: fd.get("full_name") || "",
-        preferred_name: fd.get("preferred_name") || "",
-        date_of_birth: fd.get("date_of_birth") || "",
-        age: fd.get("age") || "",
-        gender: fd.get("gender") || "",
-        nationality: fd.get("nationality") || "",
-        country_residence: fd.get("country_residence") || "",
-        city_residence: fd.get("city_residence") || "",
-        email: fd.get("email") || "",
-        whatsapp: fd.get("whatsapp") || "",
-        instagram: fd.get("instagram") || "",
-        website: fd.get("website") || "",
-        discipline: fd.get("discipline") || "",
-        discipline_other: fd.get("discipline_other") || "",
-        experience_years: fd.get("experience_years") || "",
-        current_level: fd.get("current_level") || "",
-        achievements: fd.get("achievements") || "",
-        international_competitions: fd.get("international_competitions") || "",
-        international_competitions_list: fd.get("international_competitions_list") || "",
-        why_ambassador: fd.get("why_ambassador") || "",
-        strong_candidate: fd.get("strong_candidate") || "",
-        promotion_plan: fd.get("promotion_plan") || "",
-        brand_experience: fd.get("brand_experience") || "",
-        brand_experience_details: fd.get("brand_experience_details") || "",
-        followers: fd.get("followers") || "",
-        video_quality: fd.get("video_quality") || "",
-        publish_content: fd.get("publish_content") || "",
-        content_type: getMultiValues("content_type"),
-        passport: fd.get("passport") || "",
-        travel_available: fd.get("travel_available") || "",
-        media_participation: fd.get("media_participation") || "",
-        rules_agreement: fd.get("rules_agreement") || "",
-        additional_links: fd.get("additional_links") || "",
-        support_type: getMultiValues("support_type"),
-        experience_type: getMultiValues("experience_type"),
-        suggestions: fd.get("suggestions") || "",
-        confirm_accuracy: fd.get("confirm_accuracy") ? true : false,
-        promo_usage: fd.get("promo_usage") ? true : false,
-        selection_understanding: fd.get("selection_understanding") ? true : false,
-        website_hp: fd.get("website_hp") || "",
-        submitSeconds: Number(submitSecondsField.value || 0),
-        recaptchaToken: recaptchaTokenField.value || "",
-        files: {
-          photo: photo,
-          trainingVideo: trainingVideo,
-          introVideo: introVideo
-        }
-      };
-    }
-
-    async function submitApplication(payload) {
-      const response = await fetch(WEB_APP_URL, {
-        method: "POST",
-        headers: {
-          "Content-Type": "text/plain;charset=utf-8"
-        },
-        body: JSON.stringify(payload)
-      });
-
-      const text = await response.text();
-
-      let data;
-      try {
-        data = JSON.parse(text);
-      } catch (e) {
-        throw new Error("Invalid response from server.");
-      }
-
-      return data;
-    }
-
-    form.addEventListener("submit", async function(e) {
-      e.preventDefault();
-      errorMessage.classList.remove("show");
-      successMessage.classList.remove("show");
-
-      if (!form.reportValidity()) {
-        showError("Please complete all required fields.");
-        return;
-      }
-
-      try {
-        showLoading(true);
-
-        const payload = await buildPayload();
-        const result = await submitApplication(payload);
-
-        showLoading(false);
-
-        if (result && result.success) {
-          form.reset();
-          showSuccess();
-        } else {
-          const serverMessage = result?.message || "Submission failed.";
-          showError(serverMessage);
-        }
-      } catch (err) {
-        showLoading(false);
-        showError(err.message || "Something went wrong. Please try again.");
-      }
-    });
-  </script>
-</body>
-</html>
+</main>
+<footer><div class="wrap foot"><div><a class="badge" href="/En.html" aria-label="Anatolian Warriors · Home"><img width="78" height="63" src="/handbook/assets/aw.svg" alt="Anatolian Warriors"></a><p>Istanbul · 27 August – 3 September 2027</p></div><div><h3>Competition</h3><a href="/About-en.html">About the event</a><a href="/Tickets-en.html#schedule">Schedule</a><a href="/Results.html">Results</a><a href="/ENRegistration.html">Athlete registration</a><a href="/handbook/">Athlete handbook</a></div><div><h3>Organisation</h3><a href="/Sponsorship-en.html">Sponsorship</a><a href="/Partners-en.html">Partners</a><a href="/Sponsor-application-en.html">Sponsorship enquiry</a><a href="/Anatolian-Warriors-Team.html">Join the team · TR</a><a href="/AmbassadorProgram.html">Ambassador program</a></div><div><h3>Connect</h3><a href="/ENContactus.html">Contact us</a><a href="https://www.instagram.com/anatolianwarriors/">Instagram</a><a href="https://www.youtube.com/channel/UCIr1-NJeZUK73yXA0s6RzLw">YouTube</a><a href="https://tiktok.com/@anatolianwarriors">TikTok</a></div></div>
+<div class="wrap credits"><span>© Anatolian Warriors</span><a href="/PrivacyPolicy.html">Privacy policy</a><a href="/BilgiveKurallarMerkezi.html">Information centre · TR</a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
