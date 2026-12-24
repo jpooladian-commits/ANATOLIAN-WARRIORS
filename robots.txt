@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://www.anatolianwarriors.com.tr/sitemap.xml
+Sitemap: https://www.anatolianwarriors.com.tr/articles/sitemap.xml
