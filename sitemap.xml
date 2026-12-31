@@ -1,32 +1,51 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://www.anatolianwarriors.com.tr/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>1.00</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/En.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anatolianwarriors.com.tr/" />
   </url>
   <url>
     <loc>https://www.anatolianwarriors.com.tr/En.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/En.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anatolianwarriors.com.tr/" />
   </url>
   <url>
     <loc>https://www.anatolianwarriors.com.tr/Regis.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/Regis.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/ENRegistration.html" />
   </url>
   <url>
     <loc>https://www.anatolianwarriors.com.tr/ENRegistration.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.64</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/Regis.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/ENRegistration.html" />
   </url>
   <url>
     <loc>https://www.anatolianwarriors.com.tr/handbook/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/handbook/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.anatolianwarriors.com.tr/handbook/fr.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anatolianwarriors.com.tr/handbook/de.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.anatolianwarriors.com.tr/handbook/it.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.anatolianwarriors.com.tr/handbook/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.anatolianwarriors.com.tr/handbook/ru.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anatolianwarriors.com.tr/handbook/es.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/handbook/tr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anatolianwarriors.com.tr/handbook/" />
   </url>
   <url>
     <loc>https://www.anatolianwarriors.com.tr/About-en.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.anatolianwarriors.com.tr/AmbassadorApplication.html</loc>
@@ -50,7 +69,7 @@
   </url>
   <url>
     <loc>https://www.anatolianwarriors.com.tr/Hakkimizda.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.anatolianwarriors.com.tr/MesafeliSat%C4%B1%C5%9FS%C3%B6zle%C5%9Fmesi.html</loc>
@@ -111,5 +130,96 @@
   <url>
     <loc>https://www.anatolianwarriors.com.tr/kvkk.html</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/handbook/fr.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/handbook/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.anatolianwarriors.com.tr/handbook/fr.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anatolianwarriors.com.tr/handbook/de.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.anatolianwarriors.com.tr/handbook/it.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.anatolianwarriors.com.tr/handbook/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.anatolianwarriors.com.tr/handbook/ru.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anatolianwarriors.com.tr/handbook/es.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/handbook/tr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anatolianwarriors.com.tr/handbook/" />
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/handbook/de.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/handbook/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.anatolianwarriors.com.tr/handbook/fr.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anatolianwarriors.com.tr/handbook/de.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.anatolianwarriors.com.tr/handbook/it.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.anatolianwarriors.com.tr/handbook/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.anatolianwarriors.com.tr/handbook/ru.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anatolianwarriors.com.tr/handbook/es.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/handbook/tr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anatolianwarriors.com.tr/handbook/" />
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/handbook/it.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/handbook/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.anatolianwarriors.com.tr/handbook/fr.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anatolianwarriors.com.tr/handbook/de.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.anatolianwarriors.com.tr/handbook/it.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.anatolianwarriors.com.tr/handbook/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.anatolianwarriors.com.tr/handbook/ru.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anatolianwarriors.com.tr/handbook/es.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/handbook/tr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anatolianwarriors.com.tr/handbook/" />
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/handbook/fa.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/handbook/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.anatolianwarriors.com.tr/handbook/fr.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anatolianwarriors.com.tr/handbook/de.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.anatolianwarriors.com.tr/handbook/it.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.anatolianwarriors.com.tr/handbook/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.anatolianwarriors.com.tr/handbook/ru.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anatolianwarriors.com.tr/handbook/es.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/handbook/tr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anatolianwarriors.com.tr/handbook/" />
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/handbook/ru.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/handbook/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.anatolianwarriors.com.tr/handbook/fr.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anatolianwarriors.com.tr/handbook/de.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.anatolianwarriors.com.tr/handbook/it.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.anatolianwarriors.com.tr/handbook/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.anatolianwarriors.com.tr/handbook/ru.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anatolianwarriors.com.tr/handbook/es.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/handbook/tr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anatolianwarriors.com.tr/handbook/" />
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/handbook/es.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/handbook/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.anatolianwarriors.com.tr/handbook/fr.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anatolianwarriors.com.tr/handbook/de.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.anatolianwarriors.com.tr/handbook/it.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.anatolianwarriors.com.tr/handbook/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.anatolianwarriors.com.tr/handbook/ru.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anatolianwarriors.com.tr/handbook/es.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/handbook/tr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anatolianwarriors.com.tr/handbook/" />
+  </url>
+  <url>
+    <loc>https://www.anatolianwarriors.com.tr/handbook/tr.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.anatolianwarriors.com.tr/handbook/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.anatolianwarriors.com.tr/handbook/fr.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.anatolianwarriors.com.tr/handbook/de.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.anatolianwarriors.com.tr/handbook/it.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.anatolianwarriors.com.tr/handbook/fa.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.anatolianwarriors.com.tr/handbook/ru.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.anatolianwarriors.com.tr/handbook/es.html" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.anatolianwarriors.com.tr/handbook/tr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.anatolianwarriors.com.tr/handbook/" />
   </url>
 </urlset>
