@@ -223,3 +223,30 @@ dialog::backdrop{background:#101115a8}
   .buttons .book{display:none}
   :root:lang(ru) h1{font-size:7vw}
 }
+
+/* Indexable language links live below the handbook content, not in the header. */
+.handbook-language-links{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  gap:.25rem .95rem;
+  padding-block:.9rem;
+  min-width:0;
+  max-width:100%;
+  font-size:.81rem;
+  color:var(--grey);
+}
+.handbook-language-links a{
+  display:inline-flex;
+  align-items:center;
+  min-width:0;
+  max-width:100%;
+  min-height:32px;
+  overflow-wrap:anywhere;
+  text-align:center;
+}
+.handbook-language-links a:hover,.handbook-language-links a[aria-current="page"]{color:var(--red)}
+@media(max-width:470px){
+  .handbook-language-links{gap:.15rem .75rem;padding-block:.65rem;font-size:.78rem}
+}

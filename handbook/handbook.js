@@ -2,7 +2,7 @@
   'use strict';
   const $ = (id) => document.getElementById(id);
   const all = (selector) => Array.from(document.querySelectorAll(selector));
-  const canonical = document.querySelector('[rel=canonical]').href;
+  const languageUrl = code => new URL(code === 'en' ? '/handbook/' : '/handbook/' + code + '.html', location.origin).href;
   const names = Object.fromEntries(Array.from($('locale').options, o => [o.value, o.text]));
   const keys = 'line1|line2|summary|full|read|pages|date|choose|each|download|home|share|shareTitle|scan|copy|copied|manual|qr|loading|open|error|close|prev|next|number|in|out|locale|briefingTitle|briefingText|briefingRule'.split('|');
   const translations = {
@@ -43,15 +43,11 @@
     label($('reader-download'),strings.download);
   }
   function requestedLanguage() {
-    return new URL(location.href).searchParams.get('lang') || 'en';
+    return new URL(location.href).searchParams.get('lang') || document.documentElement.lang || 'en';
   }
   localize(requestedLanguage());
   $('locale').addEventListener('change', e => {
-    localize(e.target.value);
-    const url = new URL(location.href);
-    if (language === 'en') url.searchParams.delete('lang');
-    else url.searchParams.set('lang', language);
-    try { history.replaceState(null, '', url); } catch {}
+    location.href = languageUrl(e.target.value);
   });
   if (typeof HTMLDialogElement === 'undefined' || !$('reader').showModal) return;
   document.documentElement.classList.add('js');
@@ -64,7 +60,7 @@
   });
   $('share').onclick = () => {
     $('copied').textContent = '';
-    $('address').value = language === 'en' ? canonical : canonical + '?lang=' + language;
+    $('address').value = languageUrl(language);
     $('native').hidden = !navigator.share;
     share.showModal();
   };
